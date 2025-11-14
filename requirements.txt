@@ -1,0 +1,26 @@
+# File: requirements.txt (Final Versi Groq)
+
+# Framework Web API
+fastapi
+uvicorn[standard]
+
+# LangChain - Paket Modern
+langchain
+langchain-core
+langchain-community
+langchain-groq       # <-- BARU: Untuk integrasi Groq
+langchain-chroma
+langchain-huggingface
+
+# Pemrosesan Data
+pandas
+
+# Database Vektor
+chromadb
+
+# Model Embedding
+sentence-transformers
+
+# Komputasi Numerik
+numpy
+torch
